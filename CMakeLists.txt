@@ -10,10 +10,13 @@ set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 
 project(TikTokInteractiveGD VERSION 1.0.0)
 
+set(IX_HOST "https://github.com")
+set(IX_REPO "machinezone/IXWebSocket.git")
+
 include(FetchContent)
 FetchContent_Declare(
     ixwebsocket
-    GIT_REPOSITORY https://github.com
+    GIT_REPOSITORY "${IX_HOST}/${IX_REPO}"
     GIT_TAG v11.4.5
 )
 set(USE_TLS OFF CACHE BOOL "" FORCE)
