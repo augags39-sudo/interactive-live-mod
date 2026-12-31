@@ -1,0 +1,131 @@
+{
+	"geode": "5.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "yourname.tiktok-gd",
+	"name": "TikTok Interactive GD",
+	"developer": "YourName",
+	"description": "Trigger GD gameplay actions from any TikTok Live gift.",
+	"settings": {
+		"ws-url": {
+			"name": "Bridge WebSocket URL",
+			"description": "Local TikFinity / IndoFinity WebSocket address",
+			"type": "string",
+			"default": "ws://127.0.0.1:21213/"
+		},
+		"speed-multiplier": {
+			"name": "Speed Change Amount",
+			"type": "float",
+			"default": 1.35,
+			"min": 0.25,
+			"max": 3.0
+		},
+		"rose-enabled": {
+			"name": "Enable Rose Gift",
+			"type": "bool",
+			"default": true
+		},
+		"rose-action": {
+			"name": "Rose Action",
+			"type": "string",
+			"default": "Speed Up",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		},
+		"slot1-enabled": {
+			"name": "Enable Custom Gift 1",
+			"type": "bool",
+			"default": false
+		},
+		"slot1-name": {
+			"name": "Custom Gift 1 Name",
+			"description": "Exact TikTok gift name (e.g. TikTok, Ice Cream Cone, GG)",
+			"type": "string",
+			"default": "GG"
+		},
+		"slot1-action": {
+			"name": "Custom Gift 1 Action",
+			"type": "string",
+			"default": "Jump",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		},
+		"slot2-enabled": {
+			"name": "Enable Custom Gift 2",
+			"type": "bool",
+			"default": false
+		},
+		"slot2-name": {
+			"name": "Custom Gift 2 Name",
+			"type": "string",
+			"default": "Heart Me"
+		},
+		"slot2-action": {
+			"name": "Custom Gift 2 Action",
+			"type": "string",
+			"default": "Gravity Flip",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		},
+		"slot3-enabled": {
+			"name": "Enable Custom Gift 3",
+			"type": "bool",
+			"default": false
+		},
+		"slot3-name": {
+			"name": "Custom Gift 3 Name",
+			"type": "string",
+			"default": "Doughnut"
+		},
+		"slot3-action": {
+			"name": "Custom Gift 3 Action",
+			"type": "string",
+			"default": "Slow Down",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		},
+		"slot4-enabled": {
+			"name": "Enable Custom Gift 4",
+			"type": "bool",
+			"default": false
+		},
+		"slot4-name": {
+			"name": "Custom Gift 4 Name",
+			"type": "string",
+			"default": "Galaxy"
+		},
+		"slot4-action": {
+			"name": "Custom Gift 4 Action",
+			"type": "string",
+			"default": "Kill Player",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		},
+		"slot5-enabled": {
+			"name": "Enable Custom Gift 5",
+			"type": "bool",
+			"default": false
+		},
+		"slot5-name": {
+			"name": "Custom Gift 5 Name",
+			"type": "string",
+			"default": "Lion"
+		},
+		"slot5-action": {
+			"name": "Custom Gift 5 Action",
+			"type": "string",
+			"default": "Reverse Controls",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		},
+		"other-enabled": {
+			"name": "Enable All Other Gifts",
+			"description": "Triggers when any unlisted TikTok gift is sent",
+			"type": "bool",
+			"default": false
+		},
+		"other-action": {
+			"name": "All Other Gifts Action",
+			"type": "string",
+			"default": "Jump",
+			"one-of": ["Speed Up", "Slow Down", "Jump", "Kill Player", "Gravity Flip", "Reverse Controls", "Reset Speed"]
+		}
+	}
+}
